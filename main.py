@@ -1,0 +1,1 @@
+print("Nossa primeira IA está começando")
