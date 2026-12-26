@@ -1,15 +1,31 @@
-#Ambiente virtual
+# Ambiente virtual
 .venv/
 
-#Arquivos temporários do Python
-__pychache__/
+# Arquivos temporários e caches do Python
+__pycache__/
 *.py[cod]
-
-#Arquivos de ambiente e segredos
-.env
-
-#Caches de testes
 .pytest_cache/
-
-#Caches de notebooks
+.ruff_cache/
 .ipynb_checkpoints/
+
+# Arquivos de ambiente e segredos
+.env*
+!.env.example
+
+# Ignorar arquivos de dados, mantendo a estrutura de pastas (.gitkeep)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/interim/
+data/interim/*
+!data/interim/.gitkeep
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignorar modelos temporários, mas versionar o modelo campeão para CI e Docker
+models/*
+!models/.gitkeep
+!models/iris_logreg.joblib
+
